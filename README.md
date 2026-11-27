@@ -1,5 +1,7 @@
 # Yay Installer for SteamOS (v1.0.0)
 
+⚠️ Deprecated: Installing yay directly on the SteamOS root filesystem is not recommended. SteamOS ships a minimized glibc without development headers, so compiling AUR packages on the host will fail (e.g. stdlib.h: No such file or directory). Use Distrobox instead: distrobox create -n arch -i archlinux:latest && distrobox enter arch, then install yay inside the container. This script is kept for reference only.
+
 ## English
 
 This is a bash script that automates the installation of "yay" on SteamOS, allowing you to easily manage AUR (Arch User Repository) packages. "yay" provides a user-friendly interface for searching, installing, and updating packages from the AUR.
